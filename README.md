@@ -4,6 +4,12 @@
 
 **Live app:** [finflow-expense-tracker.vercel.app](https://finflow-expense-tracker.vercel.app/)
 
+<p align="center">
+  <a href="https://finflow-expense-tracker.vercel.app/">
+    <img src="https://image.thum.io/get/width/900/crop/560/wait/5/https://finflow-expense-tracker.vercel.app/" alt="FinFlow Expense Tracker live website preview" width="100%">
+  </a>
+</p>
+
 ![Version](https://img.shields.io/badge/version-1.2.0-green)
 ![React](https://img.shields.io/badge/React-18-blue)
 ![Node](https://img.shields.io/badge/Node.js-Express-brightgreen)
