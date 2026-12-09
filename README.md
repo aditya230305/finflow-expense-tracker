@@ -2,6 +2,8 @@
 
 > A modern, full-stack expense tracker with authentication, real-time data, smart insights, and event budget tracking.
 
+**Live app:** [finflow-expense-tracker.vercel.app](https://finflow-expense-tracker.vercel.app/)
+
 ![Version](https://img.shields.io/badge/version-1.2.0-green)
 ![React](https://img.shields.io/badge/React-18-blue)
 ![Node](https://img.shields.io/badge/Node.js-Express-brightgreen)
